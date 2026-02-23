@@ -1,0 +1,14 @@
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ErmolaevaOAIP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ErmolaevaOAIP.AssemblyInfoInputs.cache
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ErmolaevaOAIP.AssemblyInfo.cs
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ErmolaevaOAIP.csproj.CoreCompileInputs.cache
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\bin\Debug\net8.0\ErmolaevaOAIP.exe
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\bin\Debug\net8.0\ErmolaevaOAIP.deps.json
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\bin\Debug\net8.0\ErmolaevaOAIP.runtimeconfig.json
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\bin\Debug\net8.0\ErmolaevaOAIP.dll
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\bin\Debug\net8.0\ErmolaevaOAIP.pdb
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ErmolaevaOAIP.dll
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\refint\ErmolaevaOAIP.dll
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ErmolaevaOAIP.pdb
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ErmolaevaOAIP.genruntimeconfig.cache
+C:\Users\ermol\source\repos\ErmolaevaOAIP\ErmolaevaOAIP\obj\Debug\net8.0\ref\ErmolaevaOAIP.dll
